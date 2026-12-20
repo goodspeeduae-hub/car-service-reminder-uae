@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Car Service Reminder UAE</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icon48.png" alt="" width="28" height="28">
+  <div>
+    <h1>Car Service Reminder</h1>
+    <p class="sub">Built for UAE heat and traffic</p>
+  </div>
+</header>
+
+<section class="car">
+  <label>Current odometer (km)
+    <input id="odo" type="number" min="0" step="100" placeholder="e.g. 64500">
+  </label>
+  <label>Average km per month
+    <input id="kmpm" type="number" min="0" step="100" placeholder="e.g. 1500">
+  </label>
+</section>
+
+<section>
+  <h2>Your jobs</h2>
+  <ul id="jobs"></ul>
+</section>
+
+<div id="editor" class="hidden">
+  <h2 id="edTitle"></h2>
+  <label>Last done on <input id="edDate" type="date"></label>
+  <label>Odometer at that time (km) <input id="edKm" type="number" min="0" step="100"></label>
+  <div class="row">
+    <label>Every (km) <input id="edEveryKm" type="number" min="0" step="500"></label>
+    <label>Every (months) <input id="edEveryMo" type="number" min="0" step="1"></label>
+  </div>
+  <div class="row">
+    <button id="edSave" class="primary">Save</button>
+    <button id="edCancel">Cancel</button>
+  </div>
+</div>
+
+<footer>
+  <a id="book" class="primary" href="https://goodspeed.ae/?utm_source=chrome_extension&utm_medium=referral" target="_blank" rel="noopener">Book a service</a>
+  <a id="wa" href="https://wa.me/971564646081" target="_blank" rel="noopener">WhatsApp</a>
+  <p class="by">Made by <a href="https://goodspeed.ae/?utm_source=chrome_extension&utm_medium=referral" target="_blank" rel="noopener">Good Speed Auto Garage, Dubai</a></p>
+</footer>
+<script src="jobs.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

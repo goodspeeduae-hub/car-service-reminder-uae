@@ -1,0 +1,30 @@
+:root { --o: #F4512F; --c: #111315; --w: #F4F4F1; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; font: 13px/1.4 system-ui, sans-serif; background: var(--w); color: var(--c); }
+header { display: flex; gap: 10px; align-items: center; padding: 12px 14px; background: var(--c); color: var(--w); }
+h1 { margin: 0; font-size: 15px; }
+.sub { margin: 0; font-size: 11px; opacity: .7; }
+h2 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #555; }
+section, #editor { padding: 10px 14px; }
+.car { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #fff; border-bottom: 1px solid #e3e3df; }
+label { display: block; font-size: 11px; color: #555; }
+input { width: 100%; margin-top: 3px; padding: 6px 8px; border: 1px solid #d0d0cc; border-radius: 6px; font: inherit; color: var(--c); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 10px; margin-bottom: 5px; background: #fff; border-radius: 8px; border-left: 4px solid #bbb; cursor: pointer; }
+li:hover { background: #fafaf8; }
+li.ok { border-left-color: #2e9e5b; }
+li.soon { border-left-color: #e8a317; }
+li.due { border-left-color: var(--o); }
+li.due .when { color: var(--o); font-weight: 600; }
+.when { color: #666; white-space: nowrap; }
+#editor { position: fixed; inset: 0; background: var(--w); overflow: auto; }
+#editor label { margin-bottom: 8px; }
+.row { display: flex; gap: 8px; }
+.row > * { flex: 1; }
+button, footer a { display: inline-block; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--c); background: #fff; color: var(--c); font: 600 13px system-ui; text-align: center; text-decoration: none; cursor: pointer; }
+.primary { background: var(--o); border-color: var(--o); color: #fff; }
+footer { padding: 10px 14px 12px; display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid #e3e3df; }
+footer > a { flex: 1; }
+.by { width: 100%; margin: 4px 0 0; font-size: 11px; color: #777; text-align: center; }
+.by a { all: unset; color: var(--o); cursor: pointer; }
+.hidden { display: none; }
